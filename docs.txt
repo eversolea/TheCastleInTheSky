@@ -1,0 +1,5 @@
+Animation Sequence is all u need for anim
+To fix mixamo movement: 
+ -Edit in sequencer -> Edit With FK Control Rig -> Bake to Control Rig
+ -Unreal Main Viewport -> FKControlRig -> Change Hip Z direction to be the same by selecting all the keys!
+ - Right-click the topmost Skeleton anim label -> Bake Animation Sequence -> Save it to a new animation
