@@ -4,10 +4,10 @@ A 3D Visualization of Laputa the "Castle in the Sky" from the movie with the sam
 **Note: The current version of this project is made in Unreal 5.6.1 for Windows. 6GB of VRAM is recommended.&**
 Download Binaries (windows): [https://drive.google.com/file/d/15ZA29yIv1gF2231vmbQ3hztrzn_qwZVm/view?usp=drive_link](https://drive.google.com/file/d/1MBbxTZbLogAnbBoVihdkh5XNlKAm8ket/view?usp=sharing)
 
-WASD - Move
-Space - Jump
-Shift - Sprint / Swim faster
-Esc - Pause menu (sometimes doesn't work, needs bugfix)
+- WASD - Move
+- Space - Jump
+- Shift - Sprint / Swim faster
+- Esc - Pause menu (sometimes doesn't work, needs bugfix)
 
 (Click the screenshots to watch gameplay)
 [![Lapuat Alpha build screenshot](https://github.com/eversolea/TheCastleInTheSky/blob/master/miscAndScreenshots/LaputaAlpha1.png)](https://www.youtube.com/watch?v=lgHObMWrUwY)
