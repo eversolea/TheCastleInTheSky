@@ -1,0 +1,104 @@
+CommonHazel
+EuropeanBeech
+EuropeanHornbeam
+Flowers_and_Plants_Nature_Pack
+Surfaces
+3D_Assets
+3D_Plants
+
+3D_Assets:
+ Alder_Tree_Trunk_tkesaasda
+ Ancient_Temple_Lintel_tjtpfb2fa
+ Ancient_Temple_Stone_tiqpfiefa
+ Ancient_Temple_Stone_tjqtecada
+ Cactus_udugcc3fa
+ Cactus_udugcdmfa
+ Cactus_udugdanfa
+ Castle_Floor_Stone_sgyvB
+ Castle_Floor_Structure_sgmgo
+ Castle_Stairs_scfdy
+ Castle_Stairs_sevuM
+ Castle_Wall_sbxuw
+ Castle_Wall_sctv3
+ Castle_Wall_scuhi
+ Castle_Wall_Stone_sdAta
+ Dead_Birch_Tree_tijjbeqfa
+ Dirty_Wooden_Table_tl1xfcbfa
+ Ficus_Tree_Trunk_wdjkdjs
+ Ficus_Tree_Trunk_wdjqbag
+ Forest_Roots_tkwqbbofa
+ Gemstones_Pack_vdsmbagiw
+ Gemstones_Pack_vdsvefoiw
+ Incense_Burner_ubiseaifa
+ Japanese_Stone_Lantern_vkubdbv
+ Maple_Tree_Trunk_vfuqee0aw
+ Mossy_Birch_Log_tjsicjffa
+ Mossy_Castle_Wall_Structure_sdxbd
+ Mossy_Embankment_thxwahida
+ Mossy_Embankment_titfbczfa
+ Mossy_Log_tjrtcibda
+ Mossy_Rock_Cluster_rcsdo
+ Mossy_Rock_Cluster_rdBuY
+ Mossy_Rock_rdCuF
+ Mossy_Rock_timteigfa
+ Mossy_Stone_sdAfk
+ Old_Metal_Pot_ubisbe2fa
+ Old_Tree_Stump_wd0lfifbw
+ Old_Wooden_Bucket_tl3ifdmfa
+ Roman_Arch_thedegyfa
+ Roman_Broken_Column_Base_tfkpeglda
+ Roman_Column_thrufgafa
+ Roman_Column_thwfba1fa
+ Roman_Column_tipjbg0fa
+ Roman_Column_tj1lebsfa
+ Roman_Column_tkxkaeqfa
+ Roman_Marble_Ornate_Plinth_tfuwdeafa
+ Roman_Marble_Ornate_Plinth_tfxpcbcfa
+ Roman_Stone_Floor_tkkrcayfa
+ Roman_Trim_tg2jailfa
+ Roman_Trim_thflagcfa
+ Roman_Trim_thjkacofa
+ Rubble_Pack_tj4mcccla
+ Wooden_Log_Assembly_rhfdj
+
+3D_Plants
+ Alexandra_Palm_ukgkcilia
+ Amaryllis_sgzkv
+ Bigleaf_Hydrangea_vgztealha
+ Bird_Of_Paradise_wfypeifha
+ Boxwood_wfypfa3ha
+ Broom_Creeper_xfqicgrqx
+ Canna_Lily_ud0mcinia
+ Chinese_Fan_Palm_ud4geejja
+ Clovers_rbDjZ
+ Common_Fern_rhDso
+ Crownbeard_tefoajkr
+ Elderberry_wfzobb2ia
+ English_Ivy_rkEit
+ European_Spindle_wk1ncbxja
+ Field_Poppy_vmcobd0ja
+ Grass_sltiN
+ Mile-a-minute_Vine_sfqns
+ Money_Plant_uchmfdyia
+ Nasturtium_rijwE
+ Native_Violet_ultkcfeja
+ Periwinkle_tfclbger
+ Pink_Cordyline_sfhhN
+ Raspberry_wf0oefeja
+ Red_Lachenalia_ug4jdb2ja
+ Rembrandt_Water_Lily_uc2kajgia
+ Ribbon_Grass_tbdpec3r
+ Ribbon_Plant_rhDrj
+ Sea_Campion_vkblbbpia
+ Sea_Thrift_vkbgaihha
+ Spineless_Yucca_vljhegvha
+ Spineless_Yucca_wfypfebha
+ Sunflower_sjrjK
+ Tropical_Palm_rkqjj
+ Violet_Wood_Sorrel_uchkajuia
+ White_Windflower_sktlN
+ Wild_Grass_vlkhcbxia
+ 
+Notes:
+-These assets are not all used in the project, but the project references them all as they were of interest
+-Nanite models were enabled on all foilage used in the project. Models render distance cutoff was changed to be very far.

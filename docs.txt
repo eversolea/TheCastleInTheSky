@@ -1,5 +1,41 @@
 Animation Sequence is all u need for anim
-To fix mixamo movement: 
+To fix mixamo root movement: 
  -Edit in sequencer -> Edit With FK Control Rig -> Bake to Control Rig
  -Unreal Main Viewport -> FKControlRig -> Change Hip Z direction to be the same by selecting all the keys!
- - Right-click the topmost Skeleton anim label -> Bake Animation Sequence -> Save it to a new animation
+ - Right-click the topmost Skeleton anim label -> Bake Animation Sequence -> Save it to a new animation]
+To fix mixamo shoulder rotation:
+ -Add Transform (Modify) Bone, Rotation y-axis 10 right, -10 left
+
+PCG
+
+
+Final tasks for alpha build:
+Make Forest (PCG ground cover, paint trees, make path to grave)
+Lanterns path to royal room
+Try to fix megascan materials by making custom mat
+Ability to clamber/climb over things (with height limit to prevent climbing up walls)
+Flower attached to robot hand, add UI to take flower and place flower
+Fix up robot state 
+Add pause menu (ability to quit / respawn)
+Add music
+Add laputa sound effects (robot, wind, etc.)
+add main menu
+set nanite maxnodes in config
+Add higher-res materials to untouched meshes
+Add easter egg (UI message and logic to Activate easteregg, allow player to fly, and teleport back to start)
+Make Grave Flower have more flowers
+Add wakeup blur animation
+Add fox squirrel sleeping (scale up/down), birds nest, gems
+
+
+
+
+Optimizations:
+See if some foilage can be a higher lod as its full detail nanite model, rather than lod0
+GPA analysis again - see what phase of rendering needs work
+
+TODO:
+Re-add collision to lower_garden_tree 
+Make "death" respawn if you fall above the window royal room height?
+
+bring it in 22nd

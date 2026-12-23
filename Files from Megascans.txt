@@ -1,3 +1,9 @@
+To get Megascans files, go to 
+https://github.com/eversolea/TheCastleInTheSky.Megascans
+and follow the readme.
+
+==================================================
+
 CommonHazel
 EuropeanBeech
 EuropeanHornbeam
