@@ -4,9 +4,9 @@ A 3D Visualization of Laputa the "Castle in the Sky" from the movie with the sam
 **Note: The current version of this project is made in Unreal 5.6.1 for Windows. 6GB of VRAM is recommended.&**
 Download Binaries (windows): [https://drive.google.com/file/d/15ZA29yIv1gF2231vmbQ3hztrzn_qwZVm/view?usp=drive_link](https://drive.google.com/file/d/1MBbxTZbLogAnbBoVihdkh5XNlKAm8ket/view?usp=sharing)
 
-[![Lapuat Alpha build screenshot](https://github.com/eversolea/TheCastleInTheSky/blob/master/miscAndScreenshots/LaputaAlpha1.png)](https://youtu.be/Vc3GTW11xQA)
-[![Lapuat Alpha build screenshot](https://github.com/eversolea/TheCastleInTheSky/blob/master/miscAndScreenshots/LaputaAlpha2.png)](https://youtu.be/Vc3GTW11xQA)
-[![Lapuat Alpha build screenshot](https://github.com/eversolea/TheCastleInTheSky/blob/master/miscAndScreenshots/LaputaAlpha3.png)](https://youtu.be/Vc3GTW11xQA)
+[![Lapuat Alpha build screenshot](https://github.com/eversolea/TheCastleInTheSky/blob/master/miscAndScreenshots/LaputaAlpha1.png)](https://www.youtube.com/watch?v=lgHObMWrUwY)
+[![Lapuat Alpha build screenshot](https://github.com/eversolea/TheCastleInTheSky/blob/master/miscAndScreenshots/LaputaAlpha2.png)](https://www.youtube.com/watch?v=lgHObMWrUwY)
+[![Lapuat Alpha build screenshot](https://github.com/eversolea/TheCastleInTheSky/blob/master/miscAndScreenshots/LaputaAlpha3.png)](https://www.youtube.com/watch?v=lgHObMWrUwY)
 
 If you want to open via Unreal Engine editor, combine the 5 Laputa.umap files in Content using 7-zip. To restore the Megascans assets, see this repo for instructions: https://github.com/eversolea/TheCastleInTheSky.Megascans
 (Many thanks to [Skyslide](https://skyslide22.artstation.com/projects/qQkP42) for their 3D Models which make up most of Laputa post-2023
