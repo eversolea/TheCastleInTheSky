@@ -17,9 +17,9 @@ Pre-2022 work:
 Misc. Portfolio Renders
   
 Although I didn't take the professional 3D Modeling / Rigging / Animation path, I have continued it as a hobby. One of the renders I've worked on is the Flapter from the Castle in the Sky movie, pictured below. Pictured after the flapter is Benny the Spaceman from the LEGO movie.
-![image](https://github.com/eversolea/CastleInTheSky/blob/master/miscAndScreenshots/PortfolioRenders/flapter_perspective1_whiteSmoke.jpg)
-![image](https://github.com/eversolea/CastleInTheSky/blob/master/miscAndScreenshots/PortfolioRenders/flapter_perspective3.jpg)
-![image](https://github.com/eversolea/CastleInTheSky/blob/master/miscAndScreenshots/PortfolioRenders/flapter_perspective1.jpg)
-![image](https://github.com/eversolea/CastleInTheSky/blob/master/miscAndScreenshots/PortfolioRenders/flapter_perspective2.jpg)
-![image](https://github.com/eversolea/CastleInTheSky-/blob/master/miscAndScreenshots/PortfolioRenders/legoMan.jpg)
+![image](https://github.com/eversolea/TheCastleInTheSky/blob/master/miscAndScreenshots/PortfolioRenders/flapter_perspective1_whiteSmoke.jpg)
+![image](https://github.com/eversolea/TheCastleInTheSky/blob/master/miscAndScreenshots/PortfolioRenders/flapter_perspective3.jpg)
+![image](https://github.com/eversolea/TheCastleInTheSky/blob/master/miscAndScreenshots/PortfolioRenders/flapter_perspective1.jpg)
+![image](https://github.com/eversolea/TheCastleInTheSky/blob/master/miscAndScreenshots/PortfolioRenders/flapter_perspective2.jpg)
+![image](https://github.com/eversolea/TheCastleInTheSky/blob/master/miscAndScreenshots/PortfolioRenders/legoMan.jpg)
 
